@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+salida*/
+*.wav
+*.mp3
+*.mp4
+*.onnx
+*.onnx.json
+.DS_Store
