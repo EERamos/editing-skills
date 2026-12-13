@@ -1,0 +1,84 @@
+{
+  "brand": "| Eduardo Ramos, CFA",
+  "disclaimer": "Es una simulación con datos pasados. No es recomendación de inversión.",
+  "fuente": "Fuente: Yahoo Finance. Backtest de la estrategia de 3 señales sobre SOXL, con corte al 11 de diciembre de 2026.",
+  "fuente_corta": "Fuente: Yahoo Finance",
+  "slides": [
+    {
+      "kicker": "Backtest · SOXL",
+      "subtitulo": "Probé entrar y salir de SOXL con 3 señales, contra comprar y aguantar. Esto salió.",
+      "tipo": "cover",
+      "titulo": "¿Y si no aguantas todo el camino?"
+    },
+    {
+      "contexto": "Eso es un CAGR de 28.26% anual compuesto en la simulación.",
+      "kicker": "La estrategia",
+      "nota": "CAGR: el crecimiento promedio por año, como si hubiera sido parejo. No lo fue.",
+      "numero": "63.12×",
+      "tipo": "dato",
+      "titulo": "La estrategia multiplicó el capital"
+    },
+    {
+      "acento": "teal",
+      "barras": [
+        {
+          "acento": "teal",
+          "etiqueta": "SOXL aguantar",
+          "texto": "42.64×",
+          "valor": 42.64
+        },
+        {
+          "etiqueta": "SPY",
+          "texto": "7.90×",
+          "valor": 7.9
+        }
+      ],
+      "contexto": "SOXL sin tocar se multiplicó por 42.64. El SPY, por 7.90.",
+      "kicker": "La comparación",
+      "numero": "42.64×",
+      "tipo": "dato",
+      "titulo": "Comprar y aguantar también pagó"
+    },
+    {
+      "contexto": "De su punto más alto al más bajo, perdió cuatro quintas partes.",
+      "kicker": "El susto",
+      "nota": "Aguantando SOXL la caída fue peor: -90.5%. Salirse a tiempo ayudó, pero no salvó a nadie del golpe.",
+      "numero": "-80.5%",
+      "tipo": "dato",
+      "titulo": "La caída máxima de la estrategia"
+    },
+    {
+      "acento": "teal",
+      "contexto": "El Sharpe mide cuánto retorno sacas por cada unidad de volatilidad que aguantas.",
+      "kicker": "El ajuste por riesgo",
+      "nota": "0.71 es decente. También dice que el retorno vino con mucho movimiento, no gratis.",
+      "numero": "0.71",
+      "tipo": "dato",
+      "titulo": "Sharpe de la estrategia"
+    },
+    {
+      "contexto": "Fueron 18 entradas en total. Ganaron 7.",
+      "kicker": "Las entradas",
+      "nota": "La mayoría perdió. Las que ganaron pagaron por las demás y sobró.",
+      "numero": "38.9%",
+      "tipo": "dato",
+      "titulo": "Entradas que ganaron"
+    },
+    {
+      "acento": "teal",
+      "contexto": "Las 3 señales lo tenían fuera del mercado en la fecha de corte.",
+      "kicker": "Al corte",
+      "nota": "Eso describe ese día. No dice qué conviene hacer hoy.",
+      "numero": "En efectivo",
+      "tipo": "dato",
+      "titulo": "El 11 de diciembre de 2026 estaba"
+    },
+    {
+      "accion": "Guárdalo si te sirve y dime qué otro backtest quieres ver.",
+      "kicker": "Para cerrar",
+      "texto": "63.12× contra 42.64× suena claro hasta que ves el -80.5% en el camino. Esa parte también es la estrategia.",
+      "tipo": "cta",
+      "titulo": "Ganó en retorno. El golpe siguió ahí."
+    }
+  ]
+}

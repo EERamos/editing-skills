@@ -1,0 +1,54 @@
+{
+  "type": "bars",
+  "kicker": "Final del Mundial 2022 · Argentina vs Francia",
+  "title": "El xG total esconde el partido",
+  "headline": "0.71",
+  "headline_label": "xG de Francia sin penales. Argentina: 1.98",
+  "bars": [
+    {
+      "label": "ARGENTINA · 20 tiros",
+      "display": "2.76",
+      "segments": [
+        {
+          "value": 1.98,
+          "color": "teal",
+          "label": "sin penal 1.98"
+        },
+        {
+          "value": 0.78,
+          "color": "terra",
+          "label": "penal 0.78"
+        }
+      ]
+    },
+    {
+      "label": "FRANCIA · 10 tiros",
+      "display": "2.27",
+      "note": "1er tiro: min 67'",
+      "segments": [
+        {
+          "value": 0.71,
+          "color": "teal",
+          "label": "0.71"
+        },
+        {
+          "value": 1.57,
+          "color": "terra",
+          "label": "2 penales 1.57"
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "label": "sin penales",
+      "color": "teal"
+    },
+    {
+      "label": "penales",
+      "color": "terra"
+    }
+  ],
+  "source": "StatsBomb (datos abiertos). Tanda de penales excluida; Argentina ganó 4-2. Segmentos con redondeo.",
+  "disclaimer": "El xG estima la calidad de los tiros, no quién mereció ganar."
+}

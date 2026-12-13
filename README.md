@@ -19,6 +19,23 @@ palabra) → **miniaturas** (la portada). Y el texto de todo pasa antes por
 | [subtitulos-cineticos](skills/subtitulos-cineticos/) | Karaoke por palabra, activa en terracota | timing.json | ASS + SRT, quemado opcional |
 | [miniaturas](skills/miniaturas/) | Portada y miniatura con número grande | JSON | PNG vertical y horizontal |
 | [humanizer](skills/humanizer/) | Quita los tics de texto de IA, en español | Texto | Texto reescrito |
+| [manim-video](skills/manim-video/) | Animación matemática vertical estilo 3Blue1Brown | Escena Manim + guion | MP4 1080×1920 con captions |
+| [carruseles](skills/carruseles/) | Carrusel de Instagram, un dato por slide | JSON con slides | PNGs 1080×1350 |
+| [graficas-x](skills/graficas-x/) | Gráfica para el feed de X + plantilla de hilo | JSON con barras/curva | PNG 1600×900 + hilo |
+
+## Plantillas (creator kit)
+
+Specs y ejemplos reales de las tres piezas fijas de cada publicación,
+con la identidad, la regla de explicación simple y el resumen de
+sincronía/QA de subtítulos: **[plantillas/](plantillas/)**.
+
+| Plantilla | Tamaño | Ejemplo |
+|---|---|---|
+| [Carrusel](plantillas/carrusel/) | 1080×1350 por slide | 4 slides del backtest SOXL (63.12x vs 42.64x) |
+| [Gráfica para X](plantillas/grafica-x/) | 1600×900 | Barras + caída -80.5%, Sharpe 0.71, CAGR 28.26% |
+| [Miniatura](plantillas/miniatura/) | 1080×1920 y 1280×720 | «¿Vender a tiempo o aguantar?» |
+
+Los ejemplos se regeneran con `python3 plantillas/generar_ejemplos.py`.
 
 ## Reglas de la casa
 
