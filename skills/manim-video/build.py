@@ -58,9 +58,11 @@ def main():
     while i < len(aligned):
         w = dict(aligned[i])
         if w["text"] == "cause": w["text"] = "cauce"
-        m = re.match(r"^\.(\d+)(%\.,|%\.|%|,|\.)?$", aligned[i + 1]["text"]) if i + 1 < len(aligned) else None
+        m = re.match(r"^\.(\d+)(%\.,|%[.,]|%|,|\.)?$", aligned[i + 1]["text"]) if i + 1 < len(aligned) else None
         if m and w["text"].replace(",", "").isdigit():
-            sep = "," if len(m.group(1)) == 3 and "%" not in (m.group(2) or "") else "."
+            # 3 digits after a non-zero integer = thousands ("2 .431" -> 2,431); "0 .125" stays 0.125
+            sep = "," if (len(m.group(1)) == 3 and "%" not in (m.group(2) or "")
+                          and w["text"].lstrip("0") != "") else "."
             w["text"] = w["text"] + sep + m.group(1) + (m.group(2) or "")
             w["end"] = aligned[i + 1]["end"]; i += 1
         elif i + 1 < len(aligned) and aligned[i + 1]["text"] == "%":
