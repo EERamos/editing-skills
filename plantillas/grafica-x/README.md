@@ -3,6 +3,9 @@
 La imagen que sostiene el hilo: se entiende sola, sin leer el tuit, y
 aguanta verse en miniatura en el timeline.
 
+El PNG de ejemplo no está en el repo: se genera en esta carpeta con
+`python3 ../generar_ejemplos.py`.
+
 ## Spec
 
 | | |
@@ -18,7 +21,7 @@ aguanta verse en miniatura en el timeline.
 
 ## Ejemplo
 
-[ejemplo-grafica-x-soxl.png](ejemplo-grafica-x-soxl.png), «Vender a
+`ejemplo-grafica-x-soxl.png`, «Vender a
 tiempo: 63.12x vs 42.64x de aguantar», barras de la estrategia, SOXL
 comprar y aguantar y SPY, con caída máxima -80.5%, Sharpe 0.71 y CAGR
 28.26% a la derecha.

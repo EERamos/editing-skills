@@ -1,8 +1,8 @@
 # plantillas, creator kit
 
 Las tres piezas fijas de cada publicación, con la misma identidad y las
-mismas reglas. Spec + ejemplo real en cada carpeta; los ejemplos se
-regeneran con `python3 generar_ejemplos.py` (Pillow, local, cero gasto).
+mismas reglas. Spec en cada carpeta; los PNG de ejemplo (no van en el
+repo) se generan con `python3 generar_ejemplos.py` (Pillow, local, cero gasto).
 
 | Plantilla | Tamaño | Para qué | Ejemplo |
 |---|---|---|---|

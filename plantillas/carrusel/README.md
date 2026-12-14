@@ -3,6 +3,9 @@
 Instagram, vertical 4:5. Una idea por slide; el carrusel completo cuenta
 una sola historia: pregunta → comparación → costo → lectura honesta.
 
+Los PNG de ejemplo no están en el repo: se generan en esta carpeta con
+`python3 ../generar_ejemplos.py`.
+
 ## Spec
 
 | | |
@@ -22,17 +25,17 @@ una sola historia: pregunta → comparación → costo → lectura honesta.
 
 1. **Portada**, una pregunta que se entiende sin contexto + un solo
    número grande + «Desliza →». Nada de fuente ni disclaimer aquí: van
-   donde están los datos. ([ejemplo-01-portada.png](ejemplo-01-portada.png))
+   donde están los datos. (`ejemplo-01-portada.png`)
 2. **La comparación**, barras horizontales en escala lineal, valor al
    final de cada barra, y una frase que traduzca la escala («la barra del
    SPY se ve chica porque, al lado de SOXL, lo es»).
-   ([ejemplo-02-comparacion.png](ejemplo-02-comparacion.png))
+   (`ejemplo-02-comparacion.png`)
 3. **El costo**, el número feo con el mismo protagonismo: caída máxima,
-   peor racha, lo que duela. ([ejemplo-03-el-costo.png](ejemplo-03-el-costo.png))
+   peor racha, lo que duela. (`ejemplo-03-el-costo.png`)
 4. **La lectura honesta**, veredicto en titular, explicación en simple
    debajo, firma y pie completo. Sin llamada a la acción de venta; como
    mucho, invitar a guardar o a ver el análisis completo.
-   ([ejemplo-04-cierre.png](ejemplo-04-cierre.png))
+   (`ejemplo-04-cierre.png`)
 
 Slides extra (si hacen falta) van entre la comparación y el costo:
 el método en simple, un ejemplo con $100, qué NO dice el dato.

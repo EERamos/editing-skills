@@ -34,6 +34,8 @@ python3 ~/workspace/custom-skills/animation-graph/render.py spec.json output.mp4
 }
 ```
 - `points`: y-values, evenly spaced in x. Give the real series (downsampled is fine); never invent points.
+  In the example above only the end values (63.12, 42.64, 7.90) are audited; the intermediate
+  points just show the format. Replace them with the real series before rendering.
 - First series is the hero: biggest line + the counter follows its tip.
 - Defaults: cream/terracotta/teal identity, Eduardo brand, disclaimer slot.
 - End labels with final values fade in during the last 20%.
