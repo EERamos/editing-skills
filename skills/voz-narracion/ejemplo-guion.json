@@ -1,6 +1,6 @@
 {
   "escenas": [
-    {"id": "hook", "texto": "Este fondo multiplicó el capital por sesenta y tres."},
+    {"id": "hook", "texto": "Esta estrategia multiplicó el capital por sesenta y tres."},
     {"id": "giro", "texto": "Pero en el camino cayó ochenta por ciento. Dos veces casi desaparece."},
     {"id": "cierre", "texto": "La señal de hoy dice: en efectivo."}
   ]

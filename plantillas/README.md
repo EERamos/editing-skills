@@ -45,7 +45,7 @@ regeneran con `python3 generar_ejemplos.py` (Pillow, local, cero gasto).
    se puso desde el pico». La implicación va antes que la fórmula.
 4. **El número grande lleva su traducción.** No basta «63.12x»: hay que
    decir «cada $1 se convirtió en $63.12». No basta «Sharpe 0.71»: hay que
-   decir «el riesgo por unidad de retorno no mejoró».
+   decir «el retorno por unidad de riesgo no mejoró».
 5. **El número feo también va en pantalla.** Si la estrategia ganó más
    pero cayó -80.5%, la caída se muestra con el mismo tamaño de letra que
    la ganancia. Nada de maquillaje.

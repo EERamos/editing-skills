@@ -175,8 +175,8 @@ def carrusel():
     img, d = slide(4)
     y = kicker(d, M, 190, "LA LECTURA HONESTA")
     y = text_block(d, M, y + 44,
-                   "Salir a tiempo ayudó. Pero el riesgo por unidad de "
-                   "retorno (Sharpe 0.71) no mejoró.",
+                   "Salir a tiempo ayudó. Pero el retorno por unidad de "
+                   "riesgo (Sharpe 0.71) no mejoró.",
                    font(FS, 56), INK, CW, 72)
     y = text_block(d, M, y + 36,
                    "En simple: la estrategia ganó más y cayó un poco menos, "
