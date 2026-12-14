@@ -1,6 +1,6 @@
 ---
 name: animation-graph
-description: Vertical animated line-graph reel (1080x1920 MP4) from a JSON spec. Lines draw themselves with a dot at the tip and a big counter counts up with the main series. Use for finance/sports numbers: equity curves, multiples, EPA/xG accumulation, growth stats. Clean-room, no network.
+description: 'Vertical animated line-graph reel (1080x1920 MP4) from a JSON spec. Lines draw themselves with a dot at the tip and a big counter counts up with the main series. Use for finance/sports numbers: equity curves, multiples, EPA/xG accumulation, growth stats. Clean-room, no network.'
 ---
 
 # animation-graph

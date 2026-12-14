@@ -1,6 +1,6 @@
 ---
 name: minimal-graphics
-description: Minimal vertical animation (1080x1920 MP4) from a JSON spec. Steps rise one by one, a dot hops up them, an orbit draws around the dot at the top, one quiet line of text. Use for simple concepts: compound interest, habits, Kelly, gradual progress. Clean-room, no network.
+description: 'Minimal vertical animation (1080x1920 MP4) from a JSON spec. Steps rise one by one, a dot hops up them, an orbit draws around the dot at the top, one quiet line of text. Use for simple concepts: compound interest, habits, Kelly, gradual progress. Clean-room, no network.'
 ---
 
 # minimal-graphics

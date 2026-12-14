@@ -1,6 +1,6 @@
 ---
 name: graficas-x
-description: Gráfica PNG 1600x900 para el feed de X (barras o curva, número grande legible en móvil, fuente y disclaimer dentro de la imagen) y plantilla de hilo-x en español, voz Eduardo Ramos, CFA. Usar para publicar un análisis de deporte o finanzas ya auditado. No publica nada: entrega la imagen y el hilo para aprobación.
+description: 'Gráfica PNG 1600x900 para el feed de X (barras o curva, número grande legible en móvil, fuente y disclaimer dentro de la imagen) y plantilla de hilo-x en español, voz Eduardo Ramos, CFA. Usar para publicar un análisis de deporte o finanzas ya auditado. No publica nada: entrega la imagen y el hilo para aprobación.'
 ---
 
 # graficas-x + hilo-x
