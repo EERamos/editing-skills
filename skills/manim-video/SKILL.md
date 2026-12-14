@@ -1,6 +1,6 @@
 ---
 name: manim-video
-description: Videos verticales 1080x1920 con Manim para Eduardo Ramos, CFA (crema/terracota/teal, "| Eduardo Ramos, CFA", cierre Cauce): transformaciones matemáticas (distribuciones, curvas, geometría) que animation-graph/minimal-graphics no pueden. Narración es-MX del TTS integrado (la voz del SOXL, nunca Piper), captions karaoke por alineación forzada, zonas seguras y QA obligatorios.
+description: 'Videos verticales 1080x1920 con Manim para Eduardo Ramos, CFA (crema/terracota/teal, "| Eduardo Ramos, CFA"; cierre Cauce solo en finanzas personales, nunca en Kelly, apuestas ni deportes): transformaciones matemáticas (distribuciones, curvas, geometría) que animation-graph/minimal-graphics no pueden. Narración es-MX del TTS integrado (la voz del SOXL, nunca Piper), captions karaoke por alineación forzada, zonas seguras y QA obligatorios.'
 ---
 
 # manim-video
@@ -25,8 +25,12 @@ Render: `.venv/bin/manim render -qm --format=mp4 --media_dir <dir> escena.py Cla
 
 Paleta: crema `#FAF3E7`, tinta `#2B241E`, terracota `#B45F2F`, teal `#1F7A72`,
 dorado `#C9982E` (tercera serie). Checker terracota/teal arriba y abajo,
-marca `| Eduardo Ramos, CFA`, cierre Cauce existente ("Dale cauce a tu
-dinero."), disclaimer visible siempre en finanzas/apuestas.
+marca `| Eduardo Ramos, CFA`, disclaimer visible siempre en finanzas/apuestas.
+
+**Cierre Cauce ("Dale cauce a tu dinero.") solo en piezas de finanzas
+personales.** Nunca en Kelly, apuestas ni deportes: Cauce no aparece junto
+a apuestas o deporte. Esos videos cierran con la firma discreta
+`| Eduardo Ramos, CFA` (como `scene_kelly.py`).
 
 Config Manim: `pixel_width=1080, pixel_height=1920, frame_width=9,
 frame_height=16, frame_rate=30` → 120 px por unidad, x∈[-4.5,4.5], y∈[-8,8],
@@ -110,5 +114,7 @@ doble Kelly (medianas $2,431/$3,164/$789, ruina 0.0%/3.7%/47.2%, simulación
 etiquetada). Curvas: KDE en log10 de una re-simulación semilla 42 cuyas
 medianas reproducen las auditadas exactas; el % de ruina mostrado es el
 auditado de `sports-finance-analytics/docs/data/kelly.json`.
+Ese MP4 se renderizó con el cierre Cauce anterior: vuelve a renderizarlo
+con la escena actual antes de usarlo.
 
 Sin gasto, sin publicar: la publicación siempre necesita aprobación de Eduardo.

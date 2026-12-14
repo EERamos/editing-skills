@@ -170,14 +170,15 @@ class KellyManim(Scene):
             self.play(Transform(cur, ncur), Transform(med, nmed),
                       Transform(badge, nbadge), run_time=2.2)
             self.wait(max(0.1, SEG[seg_i] - 2.2))
-        # ---- 6 cierre: three curves + Cauce
+        # ---- 6 cierre: three curves + discreet brand. Never the Cauce close here:
+        # Cauce does not appear next to betting, Kelly or sports content.
         self.play(FadeOut(badge), FadeOut(ax), FadeOut(med), Transform(t, self.title("Sobrevivir para\nseguir jugando")),
                   run_time=0.7)
         others = VGroup(curve(0, width=5, fill=0.10), curve(1, width=5, fill=0.10))
         legend = VGroup(*[txt(f"- {c[0]}: mediana ${c[2]:,}, ruina {c[3]}", 34, c[4], max_w=7.9)
                           for c in CASES]).arrange(DOWN, buff=0.16,
                                                    aligned_edge=LEFT).move_to([0, 3.55, 0])
-        cauce = txt("Dale cauce a tu dinero.", 46, TERRA).move_to([0, -2.85, 0])
+        firma = txt("| Eduardo Ramos, CFA", 34, "#6E6052", bold=False).move_to([0, -2.85, 0])
         self.play(FadeIn(others), FadeIn(legend), run_time=1.2)
-        self.play(FadeIn(cauce, shift=UP * 0.15), run_time=0.6)
+        self.play(FadeIn(firma, shift=UP * 0.15), run_time=0.6)
         self.wait(max(0.1, SEG[5] - 2.5))
