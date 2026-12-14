@@ -1,7 +1,16 @@
 {
   "escenas": [
-    {"id": "hook", "texto": "Esta estrategia multiplicó el capital por sesenta y tres."},
-    {"id": "giro", "texto": "Pero en el camino cayó ochenta por ciento. Dos veces casi desaparece."},
-    {"id": "cierre", "texto": "La señal de hoy dice: en efectivo."}
+    {
+      "id": "hook",
+      "texto": "Perder la mitad no se recupera ganando la mitad."
+    },
+    {
+      "id": "giro",
+      "texto": "Si tu dinero cae cincuenta por ciento, necesita subir cien para volver a donde estaba."
+    },
+    {
+      "id": "cierre",
+      "texto": "Es aritmética, no una recomendación."
+    }
   ]
 }

@@ -65,15 +65,6 @@
       "titulo": "Entradas que ganaron"
     },
     {
-      "acento": "teal",
-      "contexto": "Las 3 señales lo tenían fuera del mercado en la fecha de corte.",
-      "kicker": "Al corte",
-      "nota": "Eso describe ese día. No dice qué conviene hacer hoy.",
-      "numero": "En efectivo",
-      "tipo": "dato",
-      "titulo": "El 11 de diciembre de 2026 estaba"
-    },
-    {
       "accion": "Guárdalo si te sirve y dime qué otro backtest quieres ver.",
       "kicker": "Para cerrar",
       "texto": "63.12× contra 42.64× suena claro hasta que ves el -80.5% en el camino. Esa parte también es la estrategia.",
