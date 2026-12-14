@@ -74,7 +74,7 @@ Reglas que ya costaron correcciones (2026-12-13):
    ```
    `build.py` hace alineación forzada del audio final (faster-whisper small,
    `word_timestamps=True`, venv `~/workspace/.venv-transcribe`, audio decodificado
-   a PCM f32le 16 kHz y pasado como array — el PyAV de ese venv rompe el
+   a PCM f32le 16 kHz y pasado como array, el PyAV de ese venv rompe el
    `decode_audio` de faster-whisper), corrige tokens (dígitos partidos
    "2 .431"→"2,431", "3 .7%."→"3.7%", "cause"→"cauce"), recorta la primera
    palabra de cada escena a su inicio real (whisper la estira sobre la pausa),
@@ -87,7 +87,7 @@ Reglas que ya costaron correcciones (2026-12-13):
 ## QA obligatorio antes de entregar
 
 - Hoja de contacto: ≥3 frames por escena (inicio, mitad, final) revisados
-  visualmente — nada encimado, cortado ni fuera de zona. `build.py` la genera
+  visualmente, nada encimado, cortado ni fuera de zona. `build.py` la genera
   en `build/qa/contact-sheet.png` (requiere `voz/timing.json` junto a `build/`).
 - Sincronía: frames en ≥9 límites de palabra repartidos (`build/qa/sync-sheet.png`
   + `qa-sync.json` con la palabra activa esperada); la palabra en terracota en

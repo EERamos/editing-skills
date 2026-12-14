@@ -42,3 +42,12 @@ python3 ~/workspace/custom-skills/animation-graph/render.py spec.json output.mp4
 - Real, audited numbers only; source + cut-off in `source`.
 - Finance: keep the disclaimer. Sports: credit the data source.
 - Output is a silent MP4; add voiceover/music in a separate ffmpeg step.
+
+## Language consistency rule (Eduardo, 2026-12-13)
+On-screen text language must match narration language in EVERY scene,
+including series footer, pills, axis labels, source and disclaimer.
+English video = all-English text (e.g. "Mistakes That Cost Money · #4",
+never "Errores que cuestan dinero · #4"); Spanish video = all-Spanish.
+Brand names (Cauce, Eduardo Ramos, CFA) and URL paths are exempt.
+QA: scan the 1 fps contact sheet specifically for stray other-language
+text, especially final CTA/footer frames, before delivery.

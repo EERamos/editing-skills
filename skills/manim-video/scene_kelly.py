@@ -174,7 +174,7 @@ class KellyManim(Scene):
         self.play(FadeOut(badge), FadeOut(ax), FadeOut(med), Transform(t, self.title("Sobrevivir para\nseguir jugando")),
                   run_time=0.7)
         others = VGroup(curve(0, width=5, fill=0.10), curve(1, width=5, fill=0.10))
-        legend = VGroup(*[txt(f"— {c[0]}: mediana ${c[2]:,}, ruina {c[3]}", 34, c[4], max_w=7.9)
+        legend = VGroup(*[txt(f"- {c[0]}: mediana ${c[2]:,}, ruina {c[3]}", 34, c[4], max_w=7.9)
                           for c in CASES]).arrange(DOWN, buff=0.16,
                                                    aligned_edge=LEFT).move_to([0, 3.55, 0])
         cauce = txt("Dale cauce a tu dinero.", 46, TERRA).move_to([0, -2.85, 0])

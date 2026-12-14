@@ -1,4 +1,4 @@
-# plantillas — creator kit
+# plantillas, creator kit
 
 Las tres piezas fijas de cada publicación, con la misma identidad y las
 mismas reglas. Spec + ejemplo real en cada carpeta; los ejemplos se
@@ -12,7 +12,7 @@ regeneran con `python3 generar_ejemplos.py` (Pillow, local, cero gasto).
 
 ## Identidad
 
-- **Firma:** Eduardo Ramos, CFA — arriba a la derecha, discreta, en todas
+- **Firma:** Eduardo Ramos, CFA, arriba a la derecha, discreta, en todas
   las piezas. Sin avatar: el visual es la gráfica, el número o la frase.
 - **Paleta** (la misma de `skills/animation-graph` y `skills/miniaturas`):
 

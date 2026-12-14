@@ -20,11 +20,9 @@ La skill que las genera desde JSON es `skills/miniaturas`; esta es la spec.
 
 ## Ejemplos
 
-- [ejemplo-miniatura-vertical.png](ejemplo-miniatura-vertical.png) —
-  «¿Vender a tiempo o aguantar?» + 63.12x + «vs 42.64x comprando y
+- [ejemplo-miniatura-vertical.png](ejemplo-miniatura-vertical.png), «¿Vender a tiempo o aguantar?» + 63.12x + «vs 42.64x comprando y
   aguantando. Y una caída de -80.5% en el camino.»
-- [ejemplo-miniatura-horizontal.png](ejemplo-miniatura-horizontal.png) —
-  la misma pieza en 16:9, con la esquina de la duración libre.
+- [ejemplo-miniatura-horizontal.png](ejemplo-miniatura-horizontal.png), la misma pieza en 16:9, con la esquina de la duración libre.
 
 ## Reglas
 

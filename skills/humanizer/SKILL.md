@@ -192,13 +192,13 @@ When dashes repeatedly join clauses, make the relationship clear with words or p
 Keep hyphens and dashes in code, commands, paths, URLs, numeric ranges and established notation such as 20–25 °C, 7–2 and pp. 12–18.
 
 **Before**
-> The policy — announced without warning — affects thousands of workers — and it takes effect today.
+> The policy, announced without warning, affects thousands of workers, and it takes effect today.
 
 **After**
 > The policy, announced without warning, takes effect today and affects thousands of workers.
 
 **Keep**
-> I was going to say yes — then I saw the deposit.
+> I was going to say yes, then I saw the deposit.
 
 ### 9. Stacked qualifiers
 
